@@ -2,6 +2,51 @@
 
 **MK Toasted Siopao** is a comprehensive Java-based web application designed to manage both the online ordering experience for customers and the backend business operations for a food establishment. Built on the Spring Boot framework, the system provides robust e-commerce functionalities, role-based access control, and dynamic inventory tracking.
 
+## 👥 Collaborators
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/ImNatHarvey">
+        <img src="https://github.com/ImNatHarvey.png" width="120px;" />
+        <br />
+        <b>@ImNatHarvey</b>
+      </a>
+    </td>
+
+<td align="center">
+  <a href="https://github.com/xtyannn">
+    <img src="https://github.com/xtyannn.png" width="120px;" />
+    <br />
+    <b>@xtyannn</b>
+  </a>
+</td>
+
+<td align="center">
+  <a href="https://github.com/rewisPage">
+    <img src="https://github.com/rewisPage.png" width="120px;" />
+    <br />
+    <b>@rewisPage</b>
+  </a>
+</td>
+
+<td align="center">
+  <a href="https://github.com/n4viii">
+    <img src="https://github.com/n4viii.png" width="120px;" />
+    <br />
+    <b>@n4viii</b>
+  </a>
+</td>
+
+  </tr>
+</table>
+
+</div>
+
+---
+
 <img src="https://github.com/user-attachments/assets/9b1b7853-dd07-4283-ac38-e54d72905814" width="100%" alt="System Screenshot">
 
 <img src="https://github.com/user-attachments/assets/6061817e-760e-4c67-bb12-ffd0e9e42b12" width="100%" alt="System Screenshot">
